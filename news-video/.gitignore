@@ -1,0 +1,7 @@
+node_modules/
+out/
+.remotion/
+# BGM生成の中間ファイル (mp3 はコミットする)
+assets/bgm.wav
+npm-debug.log*
+.DS_Store

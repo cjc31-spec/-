@@ -1,0 +1,23 @@
+{
+  "name": "ai-news-video",
+  "version": "1.0.0",
+  "description": "AIニュース解説動画の自動生成 (Remotion + 自動生成BGM)",
+  "license": "UNLICENSED",
+  "scripts": {
+    "bgm": "python3 scripts/generate_bgm.py",
+    "dev": "remotion studio",
+    "render": "remotion render News out/news.mp4",
+    "build": "npm run bgm && npm run render"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.380",
+    "@remotion/fonts": "4.0.380",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.380"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}
